@@ -1,0 +1,1133 @@
+[
+  {
+    "__typename": "Product",
+    "buyBoxSuppression": false,
+    "similarItems": false,
+    "id": "6G9VW0QQAI2X",
+    "usItemId": "18611919209",
+    "isBadSplit": false,
+    "fitmentLabel": null,
+    "name": "HP 14 inch HD Windows Laptop Intel Processor N150 4GB 128GB UFS Tranquil Pink",
+    "checkStoreAvailabilityATC": false,
+    "seeShippingEligibility": false,
+    "brand": null,
+    "type": "VARIANT",
+    "shortDescription": null,
+    "averageWeight": null,
+    "weightIncrement": 1,
+    "topResult": null,
+    "additionalOfferCount": null,
+    "availabilityInNearbyStore": null,
+    "itemBeacon": null,
+    "catalogProductType": "Laptop Computers",
+    "collectibles": null,
+    "gradingTypeCode": null,
+    "conditionPriceRange": null,
+    "imageInfo": {
+      "id": "92CB18B718A44914A29ACE8066C1BE51",
+      "name": "HP-14-N150-4-128-Pink_0ce3d9f7-c4c1-42b8-9829-bcda7e1fde68.1160f366df2b136e8823ee23ab51b895.jpeg",
+      "thumbnailUrl": "https://i5.walmartimages.com/seo/HP-14-N150-4-128-Pink_0ce3d9f7-c4c1-42b8-9829-bcda7e1fde68.1160f366df2b136e8823ee23ab51b895.jpeg?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
+      "size": "104-104",
+      "allImages": []
+    },
+    "aspectInfo": {
+      "name": null,
+      "header": null,
+      "id": null,
+      "snippet": null
+    },
+    "plItem": {
+      "isPLItemToBoost": false,
+      "plItemTagString": ""
+    },
+    "canonicalUrl": "/ip/HP-14-N150-4-128-Pink/18611919209?classType=VARIANT&athbdg=L1103",
+    "conditionV2": {
+      "code": 1,
+      "groupCode": 1
+    },
+    "externalInfo": null,
+    "itemType": null,
+    "category": {
+      "categoryPathId": "0:3944:1089430:3951:8835131:1737838:1315601",
+      "path": null
+    },
+    "returnPolicy": {
+      "returnable": null,
+      "freeReturns": null,
+      "returnWindow": {
+        "value": null,
+        "unitType": "Day"
+      },
+      "returnPolicyText": null
+    },
+    "badges": {
+      "flags": [
+        {
+          "__typename": "BaseBadge",
+          "key": "SOCIAL_PROOF_ATC_FLAG",
+          "text": "In 500+ people's carts",
+          "type": "LABEL",
+          "id": "L1103",
+          "styleId": "SECONDARY_BLUE_BOLD"
+        }
+      ],
+      "tags": [],
+      "groups": [],
+      "groupsV2": [
+        {
+          "name": "ProdTileBadgeModule4",
+          "pos": "ProdTileBadgeModule4",
+          "flow": "VERTICAL_0",
+          "members": [
+            {
+              "memType": "badge",
+              "memId": "L1007",
+              "memStyleId": "PRIMARY_TRANSPARENT_WRAP",
+              "content": [
+                {
+                  "type": "TEXT",
+                  "value": "Save with",
+                  "styleId": "NAVYBLUE_BOLD",
+                  "contDesc": null,
+                  "url": null,
+                  "actionId": null,
+                  "actionContent": null
+                },
+                {
+                  "type": "SEPARATOR",
+                  "value": null,
+                  "styleId": "SPACE_2PX",
+                  "contDesc": null,
+                  "url": null,
+                  "actionId": null,
+                  "actionContent": null
+                },
+                {
+                  "type": "ICON",
+                  "value": null,
+                  "styleId": "WPLUS_NAVY_BLUE",
+                  "contDesc": "Walmart plus",
+                  "url": null,
+                  "actionId": null,
+                  "actionContent": null
+                }
+              ],
+              "contentVariants": null
+            }
+          ]
+        },
+        {
+          "name": "ProdTileBadgeModule5",
+          "pos": "ProdTileBadgeModule5",
+          "flow": "VERTICAL_0",
+          "members": [
+            {
+              "memType": "badge",
+              "memId": "L1053",
+              "memStyleId": "PRIMARY_TRANSPARENT_WRAP",
+              "content": [
+                {
+                  "type": "TEXT",
+                  "value": "Free shipping, arrives",
+                  "styleId": "CARBONGRAY_REGULAR",
+                  "contDesc": null,
+                  "url": null,
+                  "actionId": null,
+                  "actionContent": null
+                },
+                {
+                  "type": "TEXT",
+                  "value": "tomorrow",
+                  "styleId": "CARBONGRAY_BOLD",
+                  "contDesc": null,
+                  "url": null,
+                  "actionId": null,
+                  "actionContent": null
+                }
+              ],
+              "contentVariants": null
+            }
+          ]
+        },
+        {
+          "name": "flags",
+          "pos": "ProdTileBadgeModule1",
+          "flow": "HORIZONTAL",
+          "members": [
+            {
+              "memType": "badge",
+              "memId": "L1103",
+              "memStyleId": "SECONDARY_EPICBLUE",
+              "content": [
+                {
+                  "type": "TEXT",
+                  "value": "In 500+ people's carts",
+                  "styleId": "EPICBLUE_BOLD",
+                  "contDesc": null,
+                  "url": null,
+                  "actionId": null,
+                  "actionContent": null
+                }
+              ],
+              "contentVariants": null
+            }
+          ]
+        }
+      ]
+    },
+    "buyNowEligible": true,
+    "classType": "VARIANT",
+    "averageRating": 4.1,
+    "numberOfReviews": 613,
+    "departmentName": "Electronics",
+    "esrb": null,
+    "mediaRating": null,
+    "salesUnitType": "EACH",
+    "sellerId": "F55CDC31AB754BB68FE0B39041159D63",
+    "sellerName": "Walmart.com",
+    "sellerType": null,
+    "hasSellerBadge": null,
+    "isEarlyAccessItem": false,
+    "preEarlyAccessEvent": false,
+    "earlyAccessEvent": false,
+    "blitzItem": false,
+    "annualEvent": false,
+    "annualEventV2": false,
+    "availabilityStatusV2": {
+      "display": "In stock",
+      "value": "IN_STOCK"
+    },
+    "groupMetaData": {
+      "groupType": null,
+      "groupSubType": null,
+      "numberOfComponents": 0,
+      "groupComponents": null
+    },
+    "addOnServices": null,
+    "productLocation": null,
+    "fulfillmentSpeed": null,
+    "offerId": "FFD973A05DCA38DEACC66CCBF714A5B7",
+    "preOrder": {
+      "isPreOrder": false,
+      "preOrderMessage": null,
+      "preOrderStreetDateMessage": null,
+      "streetDate": null,
+      "streetDateDisplayable": null,
+      "streetDateType": null,
+      "releaseDate": null
+    },
+    "pac": null,
+    "droneAttributes": null,
+    "fulfillmentSummary": [
+      {
+        "fulfillment": "DELIVERY",
+        "storeId": "0",
+        "deliveryDate": "2026-08-13T21:59:00.000Z",
+        "fulfillmentMethods": [
+          "UNSCHEDULED"
+        ],
+        "fulfillmentBadge": null,
+        "outOfCountryEligible": null
+      }
+    ],
+    "priceInfo": {
+      "itemPrice": "$379.00",
+      "linePrice": "$259.00",
+      "linePriceDisplay": "Now $259.00",
+      "savings": "SAVE $120.00",
+      "savingsAmt": 120,
+      "wasPrice": "$379.00",
+      "wasPriceSupportText": "",
+      "unitPrice": "",
+      "shipPrice": "",
+      "minPrice": 0,
+      "minPriceForVariant": "",
+      "priceRangeString": "",
+      "subscriptionPrice": "",
+      "subscriptionString": "",
+      "subscriptionDiscountPrice": "",
+      "priceDisplayCondition": "",
+      "finalCostByWeight": false,
+      "submapType": "",
+      "eaPricingText": "",
+      "eaPricingPreText": "",
+      "memberPriceString": "",
+      "subscriptionDualPrice": null,
+      "subscriptionPercentage": null,
+      "isB2BPrice": false,
+      "dutyFee": null,
+      "priceDisplayType": "UNKNOWN"
+    },
+    "variantCriteria": [],
+    "snapEligible": false,
+    "fulfillmentTitle": "title_shipToHome_not_available",
+    "fulfillmentType": "FC",
+    "manufacturerName": null,
+    "showAtc": true,
+    "sponsoredProduct": {
+      "spQs": "kNssgQ7oDUQEsEiwsrLGPM2GV6hEmIJedOJW1atddQimwhZH43Nm9VUicybsGaK_jFEXR_b_fV6sxkzKsHowSTWxHU5opRxXkSyJvxKe0tUhHo0J20WTKqyPFcu3mFcMv4x72ZY4kP23kXWQQRPsoRqlsHX0zbGDCEgYDcwjY2pQG-EC1ldOAxCaBfdq4EcAMmBNnpNc2WBVa-etM0Ci24ZwMo68Di1K4lmAE39DsnYyT8kxx6Y45K2QEykbCYTa0jEQuiAu3HVQQLPxTd_DwQBmCjwiFJD7c28KGi4yKLsW6Xi6FDQ3WZOBvNkHcS-i",
+      "clickBeacon": "https://www.walmart.com/sp/track?adUid=ae38394c-61b8-4fb5-836c-38bd5fa8bad1-0-0&pgId=laptop&spQs=kNssgQ7oDUQEsEiwsrLGPM2GV6hEmIJedOJW1atddQimwhZH43Nm9VUicybsGaK_jFEXR_b_fV6sxkzKsHowSTWxHU5opRxXkSyJvxKe0tUhHo0J20WTKqyPFcu3mFcMv4x72ZY4kP23kXWQQRPsoRqlsHX0zbGDCEgYDcwjY2pQG-EC1ldOAxCaBfdq4EcAMmBNnpNc2WBVa-etM0Ci24ZwMo68Di1K4lmAE39DsnYyT8kxx6Y45K2QEykbCYTa0jEQuiAu3HVQQLPxTd_DwQBmCjwiFJD7c28KGi4yKLsW6Xi6FDQ3WZOBvNkHcS-i&storeId=3212&pt=search&mloc=sp-search-middle&bkt=ace1_default%7Cace2_default%7Cace3_14369%7Cbb_1_14413%7Cbb_3_14403%7Cbb_4_14404%7Ccoldstart_on%7Csearch_GLASS_SBE_EE_Discoverability_var1_rWeb&pltfm=desktop&rdf=0&plmt=__plmt__&eventST=__eventST__&pos=__pos__&bt=__bt__&tn=WMT&wtn=elh9ie&tax=3944_1089430_3951_8835131_1737838&qc=qenv&et=head_torso&st=head&dr=false",
+      "spTags": null,
+      "viewBeacon": null,
+      "metaInfo": "{\"polarisMatchType\":\"EM\"}"
+    },
+    "showOptions": false,
+    "showBuyNow": false,
+    "quickShop": null,
+    "quickShopCTALabel": null,
+    "rewards": null,
+    "promoData": [],
+    "promoDiscount": null,
+    "arExperiences": {
+      "isARHome": false,
+      "isZeekit": false,
+      "isAROptical": false
+    },
+    "eventAttributes": {
+      "priceFlip": false,
+      "specialBuy": false
+    },
+    "subscription": {
+      "__typename": "SubscriptionData",
+      "subscriptionEligible": false,
+      "showSubscriptionCTA": false,
+      "subscriptionTransactable": false
+    },
+    "hasCarePlans": true,
+    "petRx": {
+      "eligible": false,
+      "singleDispense": null
+    },
+    "vision": {
+      "ageGroup": null,
+      "visionCenterApproved": false
+    },
+    "showExploreOtherConditionsCTA": false,
+    "isPreowned": false,
+    "pglsCondition": null,
+    "newConditionProductId": null,
+    "preownedCondition": null,
+    "keyAttributes": [
+      {
+        "displayEnum": "other",
+        "value": "14 in"
+      }
+    ],
+    "mhmdFlag": false,
+    "seeSimilar": false,
+    "isQSRItem": false,
+    "isCustomizable": false,
+    "availabilityStatusDisplayValue": "In stock",
+    "carrierDownpaymentPrice": "",
+    "productLocationDisplayValue": null,
+    "externalInfoUrl": "",
+    "canAddToCart": true,
+    "description": "",
+    "flag": "In 500+ people's carts",
+    "badge": {
+      "__typename": "BaseBadge",
+      "key": "SOCIAL_PROOF_ATC_FLAG",
+      "text": "In 500+ people's carts",
+      "type": "LABEL",
+      "id": "L1103",
+      "styleId": "SECONDARY_BLUE_BOLD"
+    },
+    "groupsV2": [
+      {
+        "name": "ProdTileBadgeModule4",
+        "pos": "ProdTileBadgeModule4",
+        "flow": "VERTICAL_0",
+        "members": [
+          {
+            "memType": "badge",
+            "memId": "L1007",
+            "memStyleId": "PRIMARY_TRANSPARENT_WRAP",
+            "content": [
+              {
+                "type": "TEXT",
+                "value": "Save with",
+                "styleId": "NAVYBLUE_BOLD",
+                "contDesc": null,
+                "url": null,
+                "actionId": null,
+                "actionContent": null
+              },
+              {
+                "type": "SEPARATOR",
+                "value": null,
+                "styleId": "SPACE_2PX",
+                "contDesc": null,
+                "url": null,
+                "actionId": null,
+                "actionContent": null
+              },
+              {
+                "type": "ICON",
+                "value": null,
+                "styleId": "WPLUS_NAVY_BLUE",
+                "contDesc": "Walmart plus",
+                "url": null,
+                "actionId": null,
+                "actionContent": null
+              }
+            ],
+            "contentVariants": null
+          }
+        ]
+      },
+      {
+        "name": "ProdTileBadgeModule5",
+        "pos": "ProdTileBadgeModule5",
+        "flow": "VERTICAL_0",
+        "members": [
+          {
+            "memType": "badge",
+            "memId": "L1053",
+            "memStyleId": "PRIMARY_TRANSPARENT_WRAP",
+            "content": [
+              {
+                "type": "TEXT",
+                "value": "Free shipping, arrives",
+                "styleId": "CARBONGRAY_REGULAR",
+                "contDesc": null,
+                "url": null,
+                "actionId": null,
+                "actionContent": null
+              },
+              {
+                "type": "TEXT",
+                "value": "tomorrow",
+                "styleId": "CARBONGRAY_BOLD",
+                "contDesc": null,
+                "url": null,
+                "actionId": null,
+                "actionContent": null
+              }
+            ],
+            "contentVariants": null
+          }
+        ]
+      },
+      {
+        "name": "flags",
+        "pos": "ProdTileBadgeModule1",
+        "flow": "HORIZONTAL",
+        "members": [
+          {
+            "memType": "badge",
+            "memId": "L1103",
+            "memStyleId": "SECONDARY_EPICBLUE",
+            "content": [
+              {
+                "type": "TEXT",
+                "value": "In 500+ people's carts",
+                "styleId": "EPICBLUE_BOLD",
+                "contDesc": null,
+                "url": null,
+                "actionId": null,
+                "actionContent": null
+              }
+            ],
+            "contentVariants": null
+          }
+        ]
+      }
+    ],
+    "swipeableImages": [],
+    "socialProofBadges": null,
+    "fulfillmentBadges": [],
+    "preOrderBadge": null,
+    "fulfillmentBadgeGroups": null,
+    "specialBuy": false,
+    "priceFlip": false,
+    "image": "https://i5.walmartimages.com/seo/HP-14-N150-4-128-Pink_0ce3d9f7-c4c1-42b8-9829-bcda7e1fde68.1160f366df2b136e8823ee23ab51b895.jpeg?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
+    "imageSize": "",
+    "imageID": "92CB18B718A44914A29ACE8066C1BE51",
+    "imageName": "HP-14-N150-4-128-Pink_0ce3d9f7-c4c1-42b8-9829-bcda7e1fde68.1160f366df2b136e8823ee23ab51b895.jpeg",
+    "isOutOfStock": false,
+    "price": 259,
+    "rating": {
+      "averageRating": 4.1,
+      "numberOfReviews": 613
+    },
+    "salesUnit": "EACH",
+    "variantList": [],
+    "isVariantTypeSwatch": false,
+    "shouldLazyLoad": false,
+    "isSponsoredFlag": true,
+    "moqText": null,
+    "isLeftSideGridItem": true,
+    "productAttributes": {},
+    "discountsRaw": {
+      "discountedValue": null,
+      "discountMetaData": []
+    },
+    "productIndex": 0,
+    "itemStackPosition": 1,
+    "modularStackKey": "ae38394c-61b8-4fb5-836c-38bd5fa8bad1-0-0"
+  },
+  {
+    "__typename": "Product",
+    "buyBoxSuppression": false,
+    "similarItems": false,
+    "id": "3IPOOE5HPKZL",
+    "usItemId": "19664819396",
+    "isBadSplit": false,
+    "fitmentLabel": null,
+    "name": "Apple MacBook Neo 13-inch Apple A18 Pro chip with 6‑core CPU and 5‑core GPU, 8GB, 512GB SSD, Touch ID, Magic Keyboard - Citrus",
+    "checkStoreAvailabilityATC": false,
+    "seeShippingEligibility": false,
+    "brand": null,
+    "type": "VARIANT",
+    "shortDescription": null,
+    "averageWeight": null,
+    "weightIncrement": 1,
+    "topResult": null,
+    "additionalOfferCount": null,
+    "availabilityInNearbyStore": null,
+    "itemBeacon": null,
+    "catalogProductType": "Laptop Computers",
+    "collectibles": null,
+    "gradingTypeCode": null,
+    "conditionPriceRange": null,
+    "imageInfo": {
+      "id": "1A90DC8D09B4410C85621BC16B1199DA",
+      "name": "13-inch-MacBook-Neo-Apple-A18-Pro-chip-with-6-core-CPU-and-5-core-GPU-8GB-512GB-SSD-Touch-ID-Citrus_1f65fe6c-8c9e-4f07-9fd8-5977a3929a56.ac87611a1a03138a8be9f0a0bdda5709.jpeg",
+      "thumbnailUrl": "https://i5.walmartimages.com/seo/13-inch-MacBook-Neo-Apple-A18-Pro-chip-with-6-core-CPU-and-5-core-GPU-8GB-512GB-SSD-Touch-ID-Citrus_1f65fe6c-8c9e-4f07-9fd8-5977a3929a56.ac87611a1a03138a8be9f0a0bdda5709.jpeg?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
+      "size": "104-104",
+      "allImages": []
+    },
+    "aspectInfo": {
+      "name": null,
+      "header": null,
+      "id": null,
+      "snippet": null
+    },
+    "plItem": {
+      "isPLItemToBoost": false,
+      "plItemTagString": ""
+    },
+    "canonicalUrl": "/ip/13-inch-MacBook-Neo-Apple-A18-Pro-chip-with-6-core-CPU-and-5-core-GPU-8GB-512GB-SSD-Touch-ID-Citrus/19664819396?classType=VARIANT&athbdg=L1600",
+    "conditionV2": {
+      "code": 1,
+      "groupCode": 1
+    },
+    "externalInfo": null,
+    "itemType": null,
+    "category": {
+      "categoryPathId": "0:3944:1089430:3951:8945805:6996875",
+      "path": null
+    },
+    "returnPolicy": {
+      "returnable": null,
+      "freeReturns": null,
+      "returnWindow": {
+        "value": null,
+        "unitType": "Day"
+      },
+      "returnPolicyText": null
+    },
+    "badges": {
+      "flags": [
+        {
+          "__typename": "BaseBadge",
+          "key": "BESTSELLER",
+          "text": "Best seller",
+          "type": "LABEL",
+          "id": "L1600",
+          "styleId": "TERTIARY_BLUE_BOLD"
+        }
+      ],
+      "tags": [],
+      "groups": [],
+      "groupsV2": [
+        {
+          "name": "ProdTileBadgeModule4",
+          "pos": "ProdTileBadgeModule4",
+          "flow": "VERTICAL_0",
+          "members": [
+            {
+              "memType": "badge",
+              "memId": "L1007",
+              "memStyleId": "PRIMARY_TRANSPARENT_WRAP",
+              "content": [
+                {
+                  "type": "TEXT",
+                  "value": "Save with",
+                  "styleId": "NAVYBLUE_BOLD",
+                  "contDesc": null,
+                  "url": null,
+                  "actionId": null,
+                  "actionContent": null
+                },
+                {
+                  "type": "SEPARATOR",
+                  "value": null,
+                  "styleId": "SPACE_2PX",
+                  "contDesc": null,
+                  "url": null,
+                  "actionId": null,
+                  "actionContent": null
+                },
+                {
+                  "type": "ICON",
+                  "value": null,
+                  "styleId": "WPLUS_NAVY_BLUE",
+                  "contDesc": "Walmart plus",
+                  "url": null,
+                  "actionId": null,
+                  "actionContent": null
+                }
+              ],
+              "contentVariants": null
+            }
+          ]
+        },
+        {
+          "name": "ProdTileBadgeModule5",
+          "pos": "ProdTileBadgeModule5",
+          "flow": "VERTICAL_0",
+          "members": [
+            {
+              "memType": "badge",
+              "memId": "L1052",
+              "memStyleId": "SMALT_BLUE_MB4",
+              "content": [
+                {
+                  "type": "ICON",
+                  "value": null,
+                  "styleId": "THUNDERBOLT_SUNGLOW_ORANGE",
+                  "contDesc": "Express",
+                  "url": null,
+                  "actionId": null,
+                  "actionContent": null
+                },
+                {
+                  "type": "TEXT",
+                  "value": "Delivery as soon as",
+                  "styleId": "WHITE_REGULAR",
+                  "contDesc": null,
+                  "url": null,
+                  "actionId": null,
+                  "actionContent": null
+                },
+                {
+                  "type": "TEXT",
+                  "value": "32 mins",
+                  "styleId": "WHITE_BOLD",
+                  "contDesc": null,
+                  "url": null,
+                  "actionId": null,
+                  "actionContent": null
+                }
+              ],
+              "contentVariants": null
+            },
+            {
+              "memType": "badge",
+              "memId": "L1053",
+              "memStyleId": "PRIMARY_TRANSPARENT_WRAP",
+              "content": [
+                {
+                  "type": "TEXT",
+                  "value": "Free shipping, arrives",
+                  "styleId": "CARBONGRAY_REGULAR",
+                  "contDesc": null,
+                  "url": null,
+                  "actionId": null,
+                  "actionContent": null
+                },
+                {
+                  "type": "TEXT",
+                  "value": "today",
+                  "styleId": "CARBONGRAY_BOLD",
+                  "contDesc": null,
+                  "url": null,
+                  "actionId": null,
+                  "actionContent": null
+                }
+              ],
+              "contentVariants": null
+            },
+            {
+              "memType": "badge",
+              "memId": "L1051",
+              "memStyleId": "PRIMARY_TRANSPARENT_WRAP",
+              "content": [
+                {
+                  "type": "TEXT",
+                  "value": "Free pickup as soon as",
+                  "styleId": "CARBONGRAY_REGULAR",
+                  "contDesc": null,
+                  "url": null,
+                  "actionId": null,
+                  "actionContent": null
+                },
+                {
+                  "type": "TEXT",
+                  "value": "10am",
+                  "styleId": "CARBONGRAY_BOLD",
+                  "contDesc": null,
+                  "url": null,
+                  "actionId": null,
+                  "actionContent": null
+                }
+              ],
+              "contentVariants": null
+            }
+          ]
+        },
+        {
+          "name": "flags",
+          "pos": "ProdTileBadgeModule1",
+          "flow": "HORIZONTAL",
+          "members": [
+            {
+              "memType": "badge",
+              "memId": "L1600",
+              "memStyleId": "TERTIARY_LAVENDER",
+              "content": [
+                {
+                  "type": "TEXT",
+                  "value": "Best seller",
+                  "styleId": "HYPERBLUE_BOLD",
+                  "contDesc": null,
+                  "url": null,
+                  "actionId": null,
+                  "actionContent": null
+                }
+              ],
+              "contentVariants": null
+            }
+          ]
+        }
+      ]
+    },
+    "buyNowEligible": true,
+    "classType": "VARIANT",
+    "averageRating": 4.5,
+    "numberOfReviews": 2376,
+    "departmentName": "Electronics",
+    "esrb": null,
+    "mediaRating": null,
+    "salesUnitType": "EACH",
+    "sellerId": "F55CDC31AB754BB68FE0B39041159D63",
+    "sellerName": "Walmart.com",
+    "sellerType": null,
+    "hasSellerBadge": null,
+    "isEarlyAccessItem": false,
+    "preEarlyAccessEvent": false,
+    "earlyAccessEvent": false,
+    "blitzItem": false,
+    "annualEvent": false,
+    "annualEventV2": false,
+    "availabilityStatusV2": {
+      "display": "In stock",
+      "value": "IN_STOCK"
+    },
+    "groupMetaData": {
+      "groupType": null,
+      "groupSubType": null,
+      "numberOfComponents": 0,
+      "groupComponents": null
+    },
+    "addOnServices": null,
+    "productLocation": [
+      {
+        "displayValue": "K14",
+        "aisle": {
+          "zone": "K",
+          "aisle": 14
+        }
+      }
+    ],
+    "fulfillmentSpeed": null,
+    "offerId": "7249B7C269FE3B7FAF52A49BAB67D94B",
+    "preOrder": {
+      "isPreOrder": false,
+      "preOrderMessage": null,
+      "preOrderStreetDateMessage": null,
+      "streetDate": null,
+      "streetDateDisplayable": null,
+      "streetDateType": null,
+      "releaseDate": null
+    },
+    "pac": null,
+    "droneAttributes": null,
+    "fulfillmentSummary": [
+      {
+        "fulfillment": "DELIVERY",
+        "storeId": "3212",
+        "deliveryDate": null,
+        "fulfillmentMethods": [
+          "UNSCHEDULED",
+          "SCHEDULED"
+        ],
+        "fulfillmentBadge": null,
+        "outOfCountryEligible": null
+      },
+      {
+        "fulfillment": "DELIVERY",
+        "storeId": "3212",
+        "deliveryDate": null,
+        "fulfillmentMethods": [
+          "UNSCHEDULED",
+          "SCHEDULED"
+        ],
+        "fulfillmentBadge": null,
+        "outOfCountryEligible": null
+      },
+      {
+        "fulfillment": "DELIVERY",
+        "storeId": "3212",
+        "deliveryDate": "2026-08-12T14:00:00.000Z",
+        "fulfillmentMethods": [
+          "UNSCHEDULED",
+          "SCHEDULED"
+        ],
+        "fulfillmentBadge": null,
+        "outOfCountryEligible": null
+      },
+      {
+        "fulfillment": "PICKUP",
+        "storeId": "3212",
+        "deliveryDate": "2026-08-12T14:00:00.000Z",
+        "fulfillmentMethods": [
+          "UNSCHEDULED",
+          "SCHEDULED"
+        ],
+        "fulfillmentBadge": null,
+        "outOfCountryEligible": null
+      },
+      {
+        "fulfillment": "PICKUP",
+        "storeId": "3212",
+        "deliveryDate": "2026-08-13T15:00:00.000Z",
+        "fulfillmentMethods": [
+          "UNSCHEDULED",
+          "SCHEDULED"
+        ],
+        "fulfillmentBadge": null,
+        "outOfCountryEligible": null
+      },
+      {
+        "fulfillment": "DELIVERY",
+        "storeId": "0",
+        "deliveryDate": "2026-08-12T21:59:00.000Z",
+        "fulfillmentMethods": [
+          "UNSCHEDULED",
+          "SCHEDULED"
+        ],
+        "fulfillmentBadge": null,
+        "outOfCountryEligible": null
+      }
+    ],
+    "priceInfo": {
+      "itemPrice": "",
+      "linePrice": "$799.00",
+      "linePriceDisplay": "$799.00",
+      "savings": "",
+      "savingsAmt": 0,
+      "wasPrice": "",
+      "wasPriceSupportText": "",
+      "unitPrice": "",
+      "shipPrice": "",
+      "minPrice": 628,
+      "minPriceForVariant": "",
+      "priceRangeString": "Options from $628.00",
+      "subscriptionPrice": "",
+      "subscriptionString": "",
+      "subscriptionDiscountPrice": "",
+      "priceDisplayCondition": "",
+      "finalCostByWeight": false,
+      "submapType": "",
+      "eaPricingText": "",
+      "eaPricingPreText": "",
+      "memberPriceString": "",
+      "subscriptionDualPrice": null,
+      "subscriptionPercentage": null,
+      "isB2BPrice": false,
+      "dutyFee": null,
+      "priceDisplayType": "UNKNOWN"
+    },
+    "variantCriteria": [],
+    "snapEligible": false,
+    "fulfillmentTitle": "title_store_not_available",
+    "fulfillmentType": "STORE",
+    "manufacturerName": null,
+    "showAtc": true,
+    "sponsoredProduct": {
+      "spQs": "Na3WfJh-OYv_lay_Fx_HmPaJCnpjXLDq2LI1b8dENUOgc38LRIPc61D0CqB8QHF1FsW9SL0DYxox7Z0YuPbvmTWxHU5opRxXkSyJvxKe0tUhHo0J20WTKqyPFcu3mFcMXmq80DoH1B2a5c1XTIoxbmrZ7gURlvT5WLwenFRrV-MwbEQ255raqoM308PWPhZDqfwimLXfjcA-qYpUt00OhoknR0IxVx5eY8LR4JPqrmV6uGm-ZTrbtTOJ_jco50tJ6nIxvQ9UVXAMeUIG4WlvI01W4npF0CgQVQWN2JG24uA02tK_EpexPog1xxjxKqBS",
+      "clickBeacon": "https://www.walmart.com/sp/track?adUid=ae38394c-61b8-4fb5-836c-38bd5fa8bad1-0-0&pgId=laptop&spQs=Na3WfJh-OYv_lay_Fx_HmPaJCnpjXLDq2LI1b8dENUOgc38LRIPc61D0CqB8QHF1FsW9SL0DYxox7Z0YuPbvmTWxHU5opRxXkSyJvxKe0tUhHo0J20WTKqyPFcu3mFcMXmq80DoH1B2a5c1XTIoxbmrZ7gURlvT5WLwenFRrV-MwbEQ255raqoM308PWPhZDqfwimLXfjcA-qYpUt00OhoknR0IxVx5eY8LR4JPqrmV6uGm-ZTrbtTOJ_jco50tJ6nIxvQ9UVXAMeUIG4WlvI01W4npF0CgQVQWN2JG24uA02tK_EpexPog1xxjxKqBS&storeId=3212&pt=search&mloc=sp-search-middle&bkt=ace1_default%7Cace2_default%7Cace3_14369%7Cbb_1_14413%7Cbb_3_14403%7Cbb_4_14404%7Ccoldstart_on%7Csearch_GLASS_SBE_EE_Discoverability_var1_rWeb&pltfm=desktop&rdf=0&plmt=__plmt__&eventST=__eventST__&pos=__pos__&bt=__bt__&tn=WMT&wtn=elh9ie&tax=3944_1089430_3951_8835131_1737838&qc=qenv&et=head_torso&st=head&dr=false",
+      "spTags": null,
+      "viewBeacon": null,
+      "metaInfo": "{\"polarisMatchType\":\"EM\"}"
+    },
+    "showOptions": false,
+    "showBuyNow": false,
+    "quickShop": null,
+    "quickShopCTALabel": null,
+    "rewards": null,
+    "promoData": [],
+    "promoDiscount": null,
+    "arExperiences": {
+      "isARHome": false,
+      "isZeekit": false,
+      "isAROptical": false
+    },
+    "eventAttributes": {
+      "priceFlip": false,
+      "specialBuy": false
+    },
+    "subscription": {
+      "__typename": "SubscriptionData",
+      "subscriptionEligible": false,
+      "showSubscriptionCTA": false,
+      "subscriptionTransactable": false
+    },
+    "hasCarePlans": true,
+    "petRx": {
+      "eligible": false,
+      "singleDispense": null
+    },
+    "vision": {
+      "ageGroup": null,
+      "visionCenterApproved": false
+    },
+    "showExploreOtherConditionsCTA": false,
+    "isPreowned": false,
+    "pglsCondition": null,
+    "newConditionProductId": null,
+    "preownedCondition": null,
+    "keyAttributes": [
+      {
+        "displayEnum": "other",
+        "value": "13 in"
+      }
+    ],
+    "mhmdFlag": false,
+    "seeSimilar": false,
+    "isQSRItem": false,
+    "isCustomizable": false,
+    "availabilityStatusDisplayValue": "In stock",
+    "carrierDownpaymentPrice": "",
+    "productLocationDisplayValue": "K14",
+    "externalInfoUrl": "",
+    "canAddToCart": true,
+    "description": "",
+    "flag": "Best seller",
+    "badge": {
+      "__typename": "BaseBadge",
+      "key": "BESTSELLER",
+      "text": "Best seller",
+      "type": "LABEL",
+      "id": "L1600",
+      "styleId": "TERTIARY_BLUE_BOLD"
+    },
+    "groupsV2": [
+      {
+        "name": "ProdTileBadgeModule4",
+        "pos": "ProdTileBadgeModule4",
+        "flow": "VERTICAL_0",
+        "members": [
+          {
+            "memType": "badge",
+            "memId": "L1007",
+            "memStyleId": "PRIMARY_TRANSPARENT_WRAP",
+            "content": [
+              {
+                "type": "TEXT",
+                "value": "Save with",
+                "styleId": "NAVYBLUE_BOLD",
+                "contDesc": null,
+                "url": null,
+                "actionId": null,
+                "actionContent": null
+              },
+              {
+                "type": "SEPARATOR",
+                "value": null,
+                "styleId": "SPACE_2PX",
+                "contDesc": null,
+                "url": null,
+                "actionId": null,
+                "actionContent": null
+              },
+              {
+                "type": "ICON",
+                "value": null,
+                "styleId": "WPLUS_NAVY_BLUE",
+                "contDesc": "Walmart plus",
+                "url": null,
+                "actionId": null,
+                "actionContent": null
+              }
+            ],
+            "contentVariants": null
+          }
+        ]
+      },
+      {
+        "name": "ProdTileBadgeModule5",
+        "pos": "ProdTileBadgeModule5",
+        "flow": "VERTICAL_0",
+        "members": [
+          {
+            "memType": "badge",
+            "memId": "L1052",
+            "memStyleId": "SMALT_BLUE_MB4",
+            "content": [
+              {
+                "type": "ICON",
+                "value": null,
+                "styleId": "THUNDERBOLT_SUNGLOW_ORANGE",
+                "contDesc": "Express",
+                "url": null,
+                "actionId": null,
+                "actionContent": null
+              },
+              {
+                "type": "TEXT",
+                "value": "Delivery as soon as",
+                "styleId": "WHITE_REGULAR",
+                "contDesc": null,
+                "url": null,
+                "actionId": null,
+                "actionContent": null
+              },
+              {
+                "type": "TEXT",
+                "value": "32 mins",
+                "styleId": "WHITE_BOLD",
+                "contDesc": null,
+                "url": null,
+                "actionId": null,
+                "actionContent": null
+              }
+            ],
+            "contentVariants": null
+          },
+          {
+            "memType": "badge",
+            "memId": "L1053",
+            "memStyleId": "PRIMARY_TRANSPARENT_WRAP",
+            "content": [
+              {
+                "type": "TEXT",
+                "value": "Free shipping, arrives",
+                "styleId": "CARBONGRAY_REGULAR",
+                "contDesc": null,
+                "url": null,
+                "actionId": null,
+                "actionContent": null
+              },
+              {
+                "type": "TEXT",
+                "value": "today",
+                "styleId": "CARBONGRAY_BOLD",
+                "contDesc": null,
+                "url": null,
+                "actionId": null,
+                "actionContent": null
+              }
+            ],
+            "contentVariants": null
+          },
+          {
+            "memType": "badge",
+            "memId": "L1051",
+            "memStyleId": "PRIMARY_TRANSPARENT_WRAP",
+            "content": [
+              {
+                "type": "TEXT",
+                "value": "Free pickup as soon as",
+                "styleId": "CARBONGRAY_REGULAR",
+                "contDesc": null,
+                "url": null,
+                "actionId": null,
+                "actionContent": null
+              },
+              {
+                "type": "TEXT",
+                "value": "10am",
+                "styleId": "CARBONGRAY_BOLD",
+                "contDesc": null,
+                "url": null,
+                "actionId": null,
+                "actionContent": null
+              }
+            ],
+            "contentVariants": null
+          }
+        ]
+      },
+      {
+        "name": "flags",
+        "pos": "ProdTileBadgeModule1",
+        "flow": "HORIZONTAL",
+        "members": [
+          {
+            "memType": "badge",
+            "memId": "L1600",
+            "memStyleId": "TERTIARY_LAVENDER",
+            "content": [
+              {
+                "type": "TEXT",
+                "value": "Best seller",
+                "styleId": "HYPERBLUE_BOLD",
+                "contDesc": null,
+                "url": null,
+                "actionId": null,
+                "actionContent": null
+              }
+            ],
+            "contentVariants": null
+          }
+        ]
+      }
+    ],
+    "swipeableImages": [],
+    "socialProofBadges": null,
+    "fulfillmentBadges": [],
+    "preOrderBadge": null,
+    "fulfillmentBadgeGroups": null,
+    "specialBuy": false,
+    "priceFlip": false,
+    "image": "https://i5.walmartimages.com/seo/13-inch-MacBook-Neo-Apple-A18-Pro-chip-with-6-core-CPU-and-5-core-GPU-8GB-512GB-SSD-Touch-ID-Citrus_1f65fe6c-8c9e-4f07-9fd8-5977a3929a56.ac87611a1a03138a8be9f0a0bdda5709.jpeg?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
+    "imageSize": "",
+    "imageID": "1A90DC8D09B4410C85621BC16B1199DA",
+    "imageName": "13-inch-MacBook-Neo-Apple-A18-Pro-chip-with-6-core-CPU-and-5-core-GPU-8GB-512GB-SSD-Touch-ID-Citrus_1f65fe6c-8c9e-4f07-9fd8-5977a3929a56.ac87611a1a03138a8be9f0a0bdda5709.jpeg",
+    "isOutOfStock": false,
+    "price": 799,
+    "rating": {
+      "averageRating": 4.5,
+      "numberOfReviews": 2376
+    },
+    "salesUnit": "EACH",
+    "variantList": [],
+    "isVariantTypeSwatch": false,
+    "shouldLazyLoad": false,
+    "isSponsoredFlag": true,
+    "moqText": null,
+    "isLeftSideGridItem": false,
+    "productAttributes": {},
+    "discountsRaw": {
+      "discountedValue": null,
+      "discountMetaData": []
+    },
+    "productIndex": 1,
+    "itemStackPosition": 1,
+    "modularStackKey": "ae38394c-61b8-4fb5-836c-38bd5fa8bad1-0-0"
+  },
+  {
+    "__typename": "AdPlaceholder",
+    "type": "SponsoredVideoAd",
+    "moduleLocation": "middle",
+    "lazy": "700",
+    "adUuid": "bc3c3320-627e-4781-87d9-fa4aeb240d60",
+    "hasVideo": true,
+    "hasAd": true,
+    "moduleInfo": "{\"adExpId\":\"\",\"bucketId\":\"ace1_default|ace2_default|ace3_default\",\"ghost\":[],\"brands\":[],\"dc\":\"eus2\",\"ed\":\"6SMhrrMfwvsK8MPtZyrk1Q\"}",
+    "videoAdType": null
+  }
+]

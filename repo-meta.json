@@ -1,0 +1,39 @@
+{
+  "name": "walmart-scraper",
+  "description": "Scrape Walmart product and search data as structured JSON with the Scrapeless Scraping Browser — Python, Node.js, CLI, and MCP surfaces.",
+  "homepage": "https://www.scrapeless.com/en/product/scraping-browser",
+  "topics": [
+    "walmart",
+    "walmart-scraper",
+    "walmart-product-scraper",
+    "walmart-price-tracker",
+    "ecommerce-scraper",
+    "scraping-browser",
+    "browser-automation",
+    "data-extraction",
+    "scrapeless",
+    "web-scraping"
+  ],
+  "license": "MIT",
+  "related_product": "scraping-browser",
+  "use_case": "Walmart product and search extraction for price monitoring and catalogue research",
+  "target_keywords": [
+    "walmart scraper",
+    "scrape walmart",
+    "walmart product scraper",
+    "walmart price scraping",
+    "walmart search results scraper"
+  ],
+  "blog_links": [
+    "https://www.scrapeless.com/en/blog/walmart-scraper",
+    "https://www.scrapeless.com/en/blog/scrape-walmart-product",
+    "https://www.scrapeless.com/en/blog/walmart-scraping-proxies-scrapeless-scraping-browser-2026"
+  ],
+  "source": "split out of scraperapigather/scrapeless-scrapers (walmart-scraper)",
+  "verified": {
+    "date": "2026-08-12",
+    "surface": "Scraping Browser over CDP, Python surface",
+    "evidence": "run.py completed in 173s: 2 product pages plus 3 search pages for 'laptop'; 116 search records of which 111 are __typename Product (3 AdPlaceholder, 2 TileTakeOverProductPlaceholder); committed fixtures are from this run, search.json trimmed to 3 representative records",
+    "untested": "Node.js, CLI and MCP surfaces carried over from the monorepo unchanged and not re-run"
+  }
+}
