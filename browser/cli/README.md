@@ -109,7 +109,7 @@ scrapeless-scraping-browser --session-id "$SID" close
     "averageRating": 4.8,
     "brand": "PlayStation",
     "id": "4S6KN6TWU0A0",
-    "imageInfo": { "allImages": [{ "url": "https://i5.walmartimages.com/..." }] },
+    "imageInfo": { "allImages": [{ "url": "<i5.walmartimages.com/seo/... elided>" }] },
     "name": "Sony PlayStation 5 Video Game Console",
     "priceInfo": { "currentPrice": { "price": 499.0 } },
     "type": "Video Game Consoles"
